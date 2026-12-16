@@ -1,0 +1,55 @@
+.mainContainer{
+    width: 68%;
+    position: relative;
+    margin-top: 2rem;
+    font-family: "DM Sans", sans-serif;
+    backdrop-filter: blur(50px);
+}
+.mainContainer img{
+    width: 100%;
+
+    border-radius: 1rem;
+}
+.subContainer{
+    width: 100%;
+    height: 100%;
+  position: absolute;
+  top: 0;
+  z-index: 999;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.degree{
+  font-size: 5rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+.degree img{
+  width: 5rem;
+  height: 5rem;
+}
+.degree p {
+  font-size: 3rem;
+}
+.date{
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+}
+.date h2{
+  font-size: 1.5rem;
+  font-weight: bolder;
+}
+.date p{
+  font-weight: 400;
+}
+.cardDetails{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 68%;
+  font-family: "DM Sans", sans-serif;
+}

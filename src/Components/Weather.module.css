@@ -1,5 +1,19 @@
-.card{
-    background-color: #302f4a;
-    border: 1px solid #45445e;
-    color: white;
+.card {
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(0.75rem, 3vw, 1.25rem);
+  background-color: hsl(243, 27%, 20%);
+  border: 1px solid hsl(243, 23%, 30%);
+  border-radius: 1rem;
+}
+
+.card p {
+  color: hsl(250, 6%, 84%);
+  font-size: clamp(1rem, 4.5vw, 1.125rem);
+  font-weight: 500;
+}
+
+.card h2 {
+  font-size: clamp(1.5rem, 7vw, 2rem);
+  font-weight: 300;
 }

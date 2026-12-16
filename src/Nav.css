@@ -62,13 +62,13 @@ h1{
     gap: 0.5rem;
     margin-top: 0.5rem;
 }
- p{
+.drop-down p{
   font-weight: 800;
      font-size: 1.5rem;
      opacity: 0.8;
      padding: 0.5rem 0.8rem;
  }
- h2{
+.drop-down h2{
     font-weight: 500;
     font-size: 1.2rem;
     padding: 0.5rem 0.8rem;
@@ -83,7 +83,7 @@ h3{
     padding: 0.5rem 0.8rem;
 }
 
-p:hover{
+.drop-down p:hover{
     background-color: #686868;
     border-radius: 10px;
 }

@@ -1,8 +1,15 @@
-.mainContainer {
+.mainContainer,
+.mainForcast {
   width: 68%;
   margin-top: 2rem;
+}
+
+.mainContainer {
   font-family: "DM Sans", sans-serif;
   color: white;
+}
+.Maindiv{
+  margin-bottom:2rem;
 }
 
 .subContainer {
@@ -46,9 +53,20 @@
   margin-top: 1.25rem;
 }
 
+.mainForcast {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
 @media (max-width: 64rem) {
-  .mainContainer {
+  .mainContainer,
+  .mainForcast {
     width: 100%;
+  }
+
+  .mainForcast {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
@@ -64,4 +82,14 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
   }
+
+  .mainForcast {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.daily{
+  color: white;
+   font-size: 1.75rem;
+   font-family: "DM Sans", sans-serif;
+   margin-top: 2rem;
 }
